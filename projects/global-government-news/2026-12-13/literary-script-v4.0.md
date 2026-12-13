@@ -312,3 +312,19 @@
 预计朗读时长：约8—10分钟，随主持人语速而变化（原稿估算）。
 
 原稿按照《编剧技能 V1.1》创作，保留两条深度解读及五条快讯，文学正文不含导演技术指令。新闻事实与文明愿景相区分，历史案例用于启发新的治理思路。
+
+
+## 2026-12-13 核验来源补录（不播出）
+本次补录核对七条新闻的可靠来源与主要事实，文学台词不作修改。导演、分镜、制作可直接调用下列链接，无需从头重复选题核查；新增数据、新闻画面、后续变动仍按各自岗位核实。
+
+| 新闻 | 可核验来源与口径 |
+|---|---|
+| 德国选举与抗议 | [美联社12月12日报道](https://apnews.com/article/7a53963f844d105eb76e0456f21bbc5d)（搜索结果确认报道；直接打开受限）；[组织方Campact原始公告](https://www.campact.de/presse/mitteilung/20261212-pm-zeit-zum-handeln/)（超过40座城市、约13万人以上，为组织方统计）；[德国公共媒体](https://www.deutschlandfunk.de/demonstrationen-in-ueber-40-staedten-veranstalter-berichten-von-130-000-teilnehmern-100.html)。 |
+| 全球医疗资源 | [WHO 12月11日官方报告新闻稿](https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report)：2024年政府人均医疗支出2814与9美元；低收入国家政府支出中债息9%、卫生6%；2010—2024年平均超过五分之一已批卫生预算未执行。[全民健康覆盖日](https://www.who.int/campaigns/universal-health-coverage-day/2026)。 |
+| 比利时辞职 | [路透社12月12日报道](https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/)；[美联社](https://apnews.com/article/7387c2c0395712eb8b83150719cc2684)。 |
+| 俄乌停火动向 | [路透社12月11日报道](https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/)；[半岛电视台双方支持停火提议的报道](https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire)。系停火提议与表态，不是已实施停火。 |
+| 儿童基金会80周年 | [UNICEF官方公告](https://www.unicef.org/press-releases/fast-facts-unicef-marks-80-years-transforming-childrens-lives-yet-millions-remain)：2025年超4500万儿童因冲突和暴力流离失所，接近2010年三倍。 |
+| 厄尔尼诺 | [WMO官方预测](https://public.wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027)：预计至少持续至2027年3月，属于预测。 |
+| G20峰会 | [迈阿密－戴德县政府公告](https://www.miamidade.gov/g20/)：计划于12月14—15日举行，尚未发生。 |
+
+历史案例参考：[WHO天花专题](https://www.who.int/emergencies/situations/smallpox)。本次补录重点为当期七条新闻，并未逐句重新审核全部文学表达或历史细节。
